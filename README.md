@@ -16,6 +16,8 @@
 
 ## Executive Summary
 
+> **Project evolution:** This README documents the original AI-assisted prototype, including LLM classification and the conversational assistant. The final independent-study implementation moved to rule-based classification and routing in n8n, retained centralized ticket storage and scheduled monitoring, and removed the paid LLM and chatbot components. The architecture diagrams, AI confidence scores and assistant descriptions below are historical prototype documentation, not claims about the final workflow.
+
 This project is an AI-powered IT service-ticket automation system built in **n8n**. The workflow accepts an uploaded Excel ticket dataset, cleans and validates the data, uses an LLM to classify each ticket, applies rule-based priority logic, routes tickets to the appropriate support team, stores processed records in Google Sheets, and supports automated monitoring and conversational analysis.
 
 The system was designed to reduce repetitive ticket-triage work while keeping the workflow structured, auditable, and extensible.
